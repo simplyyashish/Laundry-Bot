@@ -105,7 +105,7 @@ function renderStatus(floor,status,updated){
 }
 // ================= FIREBASE LIVE DATA =================
 // Set this to your Firebase Realtime Database URL (no trailing slash).
-const FIREBASE_DATABASE_URL='https://YOUR-PROJECT-default-rtdb.firebaseio.com';
+const FIREBASE_DATABASE_URL='https://laundry-bot-iith-default-rtdb.firebaseio.com';
 async function fetchFloor(floor){
   try{
     const res=await fetch(`${FIREBASE_DATABASE_URL}/machines/floor${floor}.json`);
